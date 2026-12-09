@@ -20,8 +20,8 @@
       open: 'Open in Jadual', play: 'Get it on Google Play', file: 'Download the file instead',
       desktop: 'Open this link on your Android phone to add the timetable to Jadual.',
       help: 'No Jadual yet? Install it, then tap this link again. Or open Jadual and choose Paste a timetable link when you set up.',
-      privacy: 'Your browser draws this week. Jadual’s website never receives the timetable. Anyone with this link can read it.',
-      bad: 'This link is broken, cut short, or made by a newer Jadual. Ask your friend to send it again, or update Jadual.',
+      privacy: 'Your browser shows this timetable. Jadual’s website never receives it. Anyone with this link can read it.',
+      bad: 'This link is broken, cut short, or made by a newer version of Jadual. Ask your friend to send it again, or update Jadual.',
       empty: 'Open a timetable link to see it here.', grid: 'Week timetable'
     },
     ms: {
@@ -29,11 +29,11 @@
       meta: function (s, c) { return s + ' subjek · ' + c + ' kelas'; },
       weeks: 'Minggu A dan B', tabs: ['Minggu A', 'Minggu B'], chosen: 'minggu tertentu',
       dates: 'Peperiksaan dan tarikh', subjects: 'Subjek',
-      open: 'Buka dalam Jadual', play: 'Dapatkan di Google Play', file: 'Muat turun fail sebaliknya',
-      desktop: 'Buka pautan ini pada telefon Android anda untuk menambah jadual ke dalam Jadual.',
-      help: 'Belum ada Jadual? Pasang dahulu, kemudian ketik pautan ini sekali lagi. Atau buka Jadual dan pilih Tampal pautan jadual semasa persediaan.',
-      privacy: 'Pelayar anda melukis minggu ini. Laman web Jadual tidak pernah menerima jadual itu. Sesiapa yang ada pautan ini boleh membacanya.',
-      bad: 'Pautan ini rosak, terpotong atau dibuat oleh Jadual yang lebih baharu. Minta rakan anda hantar semula, atau kemas kini Jadual.',
+      open: 'Buka dalam Jadual', play: 'Dapatkan di Google Play', file: 'Atau muat turun fail',
+      desktop: 'Buka pautan ini di telefon Android anda untuk menambahnya ke Jadual.',
+      help: 'Belum ada aplikasi Jadual? Pasang dahulu, kemudian ketik pautan ini sekali lagi. Atau buka Jadual dan pilih Tampal pautan jadual semasa mula-mula guna.',
+      privacy: 'Pelayar anda yang memaparkan jadual ini. Laman web Jadual tidak pernah menerimanya. Sesiapa yang ada pautan ini boleh melihatnya.',
+      bad: 'Pautan ini rosak, terpotong atau dibuat dengan versi Jadual yang lebih baharu. Minta rakan anda hantar semula, atau kemas kini Jadual.',
       empty: 'Buka pautan jadual untuk melihatnya di sini.', grid: 'Jadual mingguan'
     },
     id: {
@@ -43,9 +43,9 @@
       dates: 'Ujian dan tanggal', subjects: 'Mata kuliah',
       open: 'Buka di Jadual', play: 'Dapatkan di Google Play', file: 'Unduh file saja',
       desktop: 'Buka tautan ini di ponsel Android kamu untuk menambahkan jadwal ke Jadual.',
-      help: 'Belum punya Jadual? Pasang dulu, lalu ketuk tautan ini lagi. Atau buka Jadual dan pilih Tempel tautan jadwal saat penyiapan.',
-      privacy: 'Browser kamu menggambar minggu ini. Situs Jadual tidak pernah menerima jadwalnya. Siapa pun yang punya tautan ini bisa membacanya.',
-      bad: 'Tautan ini rusak, terpotong, atau dibuat oleh Jadual yang lebih baru. Minta temanmu mengirim ulang, atau perbarui Jadual.',
+      help: 'Belum punya Jadual? Pasang dulu, lalu ketuk tautan ini lagi. Atau buka Jadual dan pilih Tempel tautan jadwal saat pertama kali dibuka.',
+      privacy: 'Jadwal ini ditampilkan langsung di browser kamu. Situs Jadual tidak pernah menerima jadwalnya. Siapa pun yang punya tautan ini bisa membacanya.',
+      bad: 'Tautan ini rusak, terpotong, atau dibuat dari versi Jadual yang lebih baru. Minta temanmu mengirim ulang, atau perbarui Jadual.',
       empty: 'Buka tautan jadwal untuk melihatnya di sini.', grid: 'Jadwal mingguan'
     }
   };
@@ -179,7 +179,7 @@
       model = null;
       applyStrings();
       $('bad').textContent = T[lang][payload ? 'bad' : 'empty'];
-      $('bad').hidden = false; $('ok').hidden = true; $('week').hidden = true;
+      $('bad').hidden = false; $('ok').hidden = true; $('week').hidden = true; $('privacy').hidden = true;
       return;
     }
     var open = $('open');
