@@ -22,7 +22,13 @@
       help: 'No Jadual yet? Install it, then tap this link again. Or open Jadual and choose Paste a timetable link when you set up.',
       privacy: 'Your browser shows this timetable. Jadual’s website never receives it. Anyone with this link can read it.',
       bad: 'This link is broken, cut short, or made by a newer version of Jadual. Ask your friend to send it again, or update Jadual.',
-      empty: 'Open a timetable link to see it here.', grid: 'Week timetable'
+      empty: 'Open a timetable link to see it here.', grid: 'Week timetable',
+      oth: {
+        title: 'A friend shared their routine on Jadual', kick: 'A friend shared their routine',
+        meta: function (s, c) { return plural(s, 'activity', 'activities') + ' · ' + plural(c, 'session', 'sessions'); },
+        dates: 'Dates', subjects: 'Activities',
+        privacy: 'Your browser shows this routine. Jadual’s website never receives it. Anyone with this link can read it.'
+      }
     },
     ms: {
       title: 'Seorang rakan berkongsi jadualnya di Jadual', kick: 'Seorang rakan berkongsi jadualnya',
@@ -34,7 +40,13 @@
       help: 'Belum ada aplikasi Jadual? Pasang dahulu, kemudian ketik pautan ini sekali lagi. Atau buka Jadual dan pilih Tampal pautan jadual semasa mula-mula guna.',
       privacy: 'Pelayar anda yang memaparkan jadual ini. Laman web Jadual tidak pernah menerimanya. Sesiapa yang ada pautan ini boleh melihatnya.',
       bad: 'Pautan ini rosak, terpotong atau dibuat dengan versi Jadual yang lebih baharu. Minta rakan anda hantar semula, atau kemas kini Jadual.',
-      empty: 'Buka pautan jadual untuk melihatnya di sini.', grid: 'Jadual mingguan'
+      empty: 'Buka pautan jadual untuk melihatnya di sini.', grid: 'Jadual mingguan',
+      oth: {
+        title: 'Seorang rakan berkongsi rutinnya di Jadual', kick: 'Seorang rakan berkongsi rutinnya',
+        meta: function (s, c) { return s + ' aktiviti · ' + c + ' sesi'; },
+        dates: 'Tarikh', subjects: 'Aktiviti',
+        privacy: 'Pelayar anda yang memaparkan rutin ini. Laman web Jadual tidak pernah menerimanya. Sesiapa yang ada pautan ini boleh melihatnya.'
+      }
     },
     id: {
       title: 'Seorang teman membagikan jadwalnya di Jadual', kick: 'Seorang teman membagikan jadwalnya',
@@ -46,10 +58,23 @@
       help: 'Belum punya Jadual? Pasang dulu, lalu ketuk tautan ini lagi. Atau buka Jadual dan pilih Tempel tautan jadwal saat pertama kali dibuka.',
       privacy: 'Jadwal ini ditampilkan langsung di browser kamu. Situs Jadual tidak pernah menerima jadwalnya. Siapa pun yang punya tautan ini bisa membacanya.',
       bad: 'Tautan ini rusak, terpotong, atau dibuat dari versi Jadual yang lebih baru. Minta temanmu mengirim ulang, atau perbarui Jadual.',
-      empty: 'Buka tautan jadwal untuk melihatnya di sini.', grid: 'Jadwal mingguan'
+      empty: 'Buka tautan jadwal untuk melihatnya di sini.', grid: 'Jadwal mingguan',
+      oth: {
+        title: 'Seorang teman membagikan rutinitasnya di Jadual', kick: 'Seorang teman membagikan rutinitasnya',
+        meta: function (s, c) { return s + ' kegiatan · ' + c + ' sesi'; },
+        dates: 'Tanggal', subjects: 'Kegiatan',
+        privacy: 'Rutinitas ini ditampilkan langsung di browser kamu. Situs Jadual tidak pernah menerimanya. Siapa pun yang punya tautan ini bisa membacanya.'
+      }
     }
   };
   function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+  /* The words for the open link: a weekly routine has activities and sessions, not subjects and classes. */
+  function words() {
+    var base = T[lang], out = {}, k;
+    for (k in base) out[k] = base[k];
+    if (model && model.semester.everyday) for (k in base.oth) out[k] = base.oth[k];
+    return out;
+  }
 
   var $ = function (id) { return document.getElementById(id); };
   var lang = pickLang(), model = null, week = 'a', payload = '', android = /Android/i.test(navigator.userAgent);
@@ -75,7 +100,7 @@
   function subjectOf(id) { for (var i = 0; i < model.subjects.length; i++) if (model.subjects[i].id === id) return model.subjects[i]; return null; }
 
   function applyStrings() {
-    var t = T[lang];
+    var t = words();
     document.documentElement.lang = lang;
     document.title = t.title;
     $('play').textContent = t.play; $('open').textContent = t.open; $('file').textContent = t.file;
@@ -87,7 +112,7 @@
   }
 
   function render() {
-    var t = T[lang], weekly = [], dated = [], i;
+    var t = words(), weekly = [], dated = [], i;
     for (i = 0; i < model.slots.length; i++) (model.slots[i].date ? dated : weekly).push(model.slots[i]);
     $('kick').textContent = t.kick;
     $('title').textContent = model.semester.name;
