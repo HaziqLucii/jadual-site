@@ -1,0 +1,104 @@
+{
+  "payload": "AR3OQUrDQBSA4UkyNYiQIqKLovIOUGpnArVdGgIKNTIoHuBpHumQ-JBJhtqTuOlCXLnozmt4ANduvIbU_wLfHx_d0RO1HTnQoMd6cqbP4Wf98VkcDB-mNJtOhv8ppXWaRgNDXNrS1sgwpyW6CpkqdIgcF-Y-VTrtG48MN975Bi4sYySOb6nGFbYIhhxyVWMH156x3kIiyfAZa8jdCDJf2t0gNotVax_bnrlSYyX6YU-Y32i0f0ml5woyaJA7tKDDd_G2J-TXt9RJTsvtkm8sLkDJIEoOg5O1fJH5HNRrIXc24an4Aw",
+  "link": "https://haziqlucii.github.io/jadual-site/t/#AR3OQUrDQBSA4UkyNYiQIqKLovIOUGpnArVdGgIKNTIoHuBpHumQ-JBJhtqTuOlCXLnozmt4ANduvIbU_wLfHx_d0RO1HTnQoMd6cqbP4Wf98VkcDB-mNJtOhv8ppXWaRgNDXNrS1sgwpyW6CpkqdIgcF-Y-VTrtG48MN975Bi4sYySOb6nGFbYIhhxyVWMH156x3kIiyfAZa8jdCDJf2t0gNotVax_bnrlSYyX6YU-Y32i0f0ml5woyaJA7tKDDd_G2J-TXt9RJTsvtkm8sLkDJIEoOg5O1fJH5HNRrIXc24an4Aw",
+  "expected": {
+    "format": "jadual",
+    "version": 5,
+    "semester": {
+      "name": "Semester 2 2026/27 ✨",
+      "startDate": "2027-02-15",
+      "abWeeks": true,
+      "everyday": true
+    },
+    "customColours": ",b8e986,,,,,,112233",
+    "subjects": [
+      {
+        "id": "s0",
+        "name": "Pendidikan Kewarganegaraan",
+        "code": "MPU3123",
+        "lecturer": "Puan Nurul Aina",
+        "highlighter": 3,
+        "sortOrder": 0
+      },
+      {
+        "id": "s1",
+        "name": "Rekayasa Perangkat Lunak ✨",
+        "code": "",
+        "lecturer": "Bapak Dr. Budi",
+        "highlighter": 9,
+        "sortOrder": 1
+      },
+      {
+        "id": "s2",
+        "name": "Physics",
+        "code": "PH101",
+        "lecturer": "",
+        "highlighter": 15,
+        "sortOrder": 2
+      }
+    ],
+    "slots": [
+      {
+        "id": "c0",
+        "subjectId": "s0",
+        "day": 0,
+        "startMin": 487,
+        "endMin": 533,
+        "room": "Gedung B lantai 2",
+        "type": "lab",
+        "weekRule": "a",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c1",
+        "subjectId": "s1",
+        "day": 2,
+        "startMin": 0,
+        "endMin": 1440,
+        "room": "",
+        "type": "none",
+        "weekRule": "b",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c2",
+        "subjectId": "s2",
+        "day": 4,
+        "startMin": 600,
+        "endMin": 650,
+        "room": "Dewan Kuliah 1",
+        "type": "tutorial",
+        "weekRule": "chosen",
+        "chosenWeeks": [
+          1,
+          3,
+          14,
+          21
+        ]
+      },
+      {
+        "id": "c3",
+        "subjectId": "s0",
+        "day": 5,
+        "startMin": 540,
+        "endMin": 660,
+        "room": "DK 1",
+        "type": "exam",
+        "weekRule": "all",
+        "chosenWeeks": [],
+        "date": "2027-01-18"
+      },
+      {
+        "id": "c4",
+        "subjectId": "s2",
+        "day": 6,
+        "startMin": 300,
+        "endMin": 330,
+        "room": "",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      }
+    ]
+  }
+}

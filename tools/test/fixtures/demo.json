@@ -1,0 +1,250 @@
+{
+  "payload": "AT2OwW7TQBRFbWfsQBqoC2XH4q1YGnvc0LWTFLVyHIU6FWL5mk7iV-xxNTNuVdb8QKUu-QK-pJ-QJV_BGtmN2F29e899136Viwoi4CH_9JEf_037-1M0CLlRzco0Smh3kvMw8qcqgKQiiQV8a3S97lmvZyQFKkjKjbhU6GYJD_mbharXAcyogq-CIBVoLPtgUlc3jREK5sLc1ep7VxqFXek5XgtdQNpUqBzHb79fohaQ32sjqi4Zh-8WMoCcDMEpXqOCM10hlXbv_ZkusaIVfIBEE0qY0C2VpNFQLfvZ4iKOeHxwoU0Ap7imH3CORYXSY36ywivRkidyU5Iu3JN5FIV-pgNYooRMEMxIbph7mNdrc4dKtEmSQiiSm3bVKNxv939GhQXM8YrQ9XzL-tOTbJpC7Fhb1qkRs548ycYpcM_-9XyLBi8fXcnGSziyvjx5v22WtfbDf-kM2p7xEvgLZ8tkb5ovhs7Pfgcfsb2dGQ_fbtkzEVl73ZclRN5wZ48GbLeBs8MWzlKI_wE",
+  "link": "https://haziqlucii.github.io/jadual-site/t/#AT2OwW7TQBRFbWfsQBqoC2XH4q1YGnvc0LWTFLVyHIU6FWL5mk7iV-xxNTNuVdb8QKUu-QK-pJ-QJV_BGtmN2F29e899136Viwoi4CH_9JEf_037-1M0CLlRzco0Smh3kvMw8qcqgKQiiQV8a3S97lmvZyQFKkjKjbhU6GYJD_mbharXAcyogq-CIBVoLPtgUlc3jREK5sLc1ep7VxqFXek5XgtdQNpUqBzHb79fohaQ32sjqi4Zh-8WMoCcDMEpXqOCM10hlXbv_ZkusaIVfIBEE0qY0C2VpNFQLfvZ4iKOeHxwoU0Ap7imH3CORYXSY36ywivRkidyU5Iu3JN5FIV-pgNYooRMEMxIbph7mNdrc4dKtEmSQiiSm3bVKNxv939GhQXM8YrQ9XzL-tOTbJpC7Fhb1qkRs548ycYpcM_-9XyLBi8fXcnGSziyvjx5v22WtfbDf-kM2p7xEvgLZ8tkb5ovhs7Pfgcfsb2dGQ_fbtkzEVl73ZclRN5wZ48GbLeBs8MWzlKI_wE",
+  "expected": {
+    "format": "jadual",
+    "version": 5,
+    "semester": {
+      "name": "Sem 1 2026/27",
+      "startDate": "2026-08-10",
+      "abWeeks": true,
+      "everyday": false
+    },
+    "subjects": [
+      {
+        "id": "s0",
+        "name": "Data Structures",
+        "code": "CS201",
+        "lecturer": "Dr. Aminah Yusof",
+        "highlighter": 3,
+        "sortOrder": 0
+      },
+      {
+        "id": "s1",
+        "name": "Linear Algebra",
+        "code": "MA202",
+        "lecturer": "Prof. Lim Wei Keat",
+        "highlighter": 0,
+        "sortOrder": 1
+      },
+      {
+        "id": "s2",
+        "name": "Computer Networks",
+        "code": "CS210",
+        "lecturer": "Dr. Rajesh Kumar",
+        "highlighter": 2,
+        "sortOrder": 2
+      },
+      {
+        "id": "s3",
+        "name": "Database Systems",
+        "code": "CS230",
+        "lecturer": "Pn. Siti Hajar Ismail",
+        "highlighter": 1,
+        "sortOrder": 3
+      },
+      {
+        "id": "s4",
+        "name": "Islamic & Asian Civilisation",
+        "code": "MPU3123",
+        "lecturer": "Ust. Hafiz Rahman",
+        "highlighter": 6,
+        "sortOrder": 4
+      },
+      {
+        "id": "s5",
+        "name": "Academic English",
+        "code": "EN110",
+        "lecturer": "Ms. Tan Mei Ling",
+        "highlighter": 4,
+        "sortOrder": 5
+      },
+      {
+        "id": "s6",
+        "name": "Software Engineering",
+        "code": "CS250",
+        "lecturer": "Dr. Farah Nadia",
+        "highlighter": 5,
+        "sortOrder": 6
+      }
+    ],
+    "slots": [
+      {
+        "id": "c0",
+        "subjectId": "s0",
+        "day": 0,
+        "startMin": 480,
+        "endMin": 590,
+        "room": "DK 3",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c1",
+        "subjectId": "s1",
+        "day": 0,
+        "startMin": 600,
+        "endMin": 710,
+        "room": "DK 5",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c2",
+        "subjectId": "s2",
+        "day": 0,
+        "startMin": 840,
+        "endMin": 950,
+        "room": "BK 2",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c3",
+        "subjectId": "s3",
+        "day": 1,
+        "startMin": 540,
+        "endMin": 650,
+        "room": "DK 1",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c4",
+        "subjectId": "s5",
+        "day": 1,
+        "startMin": 660,
+        "endMin": 770,
+        "room": "BT 4",
+        "type": "tutorial",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c5",
+        "subjectId": "s0",
+        "day": 1,
+        "startMin": 840,
+        "endMin": 1010,
+        "room": "MK 2",
+        "type": "lab",
+        "weekRule": "a",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c6",
+        "subjectId": "s3",
+        "day": 1,
+        "startMin": 840,
+        "endMin": 1010,
+        "room": "MK 2",
+        "type": "lab",
+        "weekRule": "b",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c7",
+        "subjectId": "s1",
+        "day": 2,
+        "startMin": 480,
+        "endMin": 590,
+        "room": "BT 2",
+        "type": "tutorial",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c8",
+        "subjectId": "s4",
+        "day": 2,
+        "startMin": 600,
+        "endMin": 710,
+        "room": "DSP",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "c9",
+        "subjectId": "s6",
+        "day": 2,
+        "startMin": 900,
+        "endMin": 1010,
+        "room": "DK 4",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "ca",
+        "subjectId": "s2",
+        "day": 3,
+        "startMin": 480,
+        "endMin": 590,
+        "room": "BT 3",
+        "type": "tutorial",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "cb",
+        "subjectId": "s6",
+        "day": 3,
+        "startMin": 600,
+        "endMin": 770,
+        "room": "MK 1",
+        "type": "lab",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "cc",
+        "subjectId": "s0",
+        "day": 3,
+        "startMin": 840,
+        "endMin": 950,
+        "room": "BT 1",
+        "type": "tutorial",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "cd",
+        "subjectId": "s3",
+        "day": 4,
+        "startMin": 480,
+        "endMin": 590,
+        "room": "BT 5",
+        "type": "tutorial",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "ce",
+        "subjectId": "s5",
+        "day": 4,
+        "startMin": 600,
+        "endMin": 710,
+        "room": "DK 2",
+        "type": "lecture",
+        "weekRule": "all",
+        "chosenWeeks": []
+      },
+      {
+        "id": "cf",
+        "subjectId": "s2",
+        "day": 4,
+        "startMin": 900,
+        "endMin": 1010,
+        "room": "MK 3",
+        "type": "lab",
+        "weekRule": "all",
+        "chosenWeeks": []
+      }
+    ]
+  }
+}
