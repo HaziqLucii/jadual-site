@@ -58,12 +58,9 @@
 
     var blks = q('[data-blk]'), cnt = q('[data-wkn]')[0], o = { v: 0 };
     cnt.textContent = '0';
-    var tl = g.timeline({ scrollTrigger: wide
-      ? { trigger: q('[data-wk]')[0], start: 'top top', end: '+=240%', pin: true, scrub: .6, anticipatePin: 1 }
-      : { trigger: q('[data-wk]')[0], start: 'top 70%' } });
-    tl.fromTo(blks, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .4, stagger: wide ? .25 : .08, ease: 'power2.inOut' }, 0)
-      .to(o, { v: 16, duration: (wide ? .25 : .08) * 15 + .4, ease: 'none', onUpdate: function () { cnt.textContent = String(Math.round(o.v)); } }, 0);
-    if (wide) tl.to({}, { duration: .6 });
+    var tl = g.timeline({ scrollTrigger: { trigger: q('[data-wk]')[0], start: 'top 70%' } });
+    tl.fromTo(blks, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .4, stagger: .1, ease: 'power2.inOut' }, 0)
+      .to(o, { v: 16, duration: .1 * 15 + .4, ease: 'none', onUpdate: function () { cnt.textContent = String(Math.round(o.v)); } }, 0);
 
     q('[data-row]').forEach(function (r) {
       var t2 = g.timeline({ scrollTrigger: { trigger: r, start: 'top 84%' } });
@@ -73,7 +70,6 @@
         t2.fromTo(m, { backgroundSize: '0% 55%' }, { backgroundSize: '100% 55%', duration: .6, ease: 'power2.inOut' }, '-=.1');
       }
     });
-    g.from(q('[data-cphone]'), { y: 80, opacity: 0, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: q('[data-cphone]')[0], start: 'top 85%' } });
 
     var wt = g.timeline({ scrollTrigger: wide
       ? { trigger: q('[data-wall]')[0], start: 'top top', end: '+=220%', pin: true, scrub: .5, anticipatePin: 1 }
@@ -85,32 +81,6 @@
         .to(wopts[i], { opacity: 1, duration: .3 }, i);
     }
     wt.to({}, { duration: .8 });
-
-    var nsec = q('[data-notes]')[0], nframes = q('[data-nframe]'), nsteps = q('[data-nstep]');
-    if (nsec && wide && window.innerHeight >= 800 && nframes.length === 4 && nsteps.length === 4) {
-      nsec.setAttribute('data-live', '1');
-      nsec.style.height = '100vh';
-      nsec.style.paddingTop = '90px';
-      nsec.style.paddingBottom = '32px';
-      var nt = g.timeline({ scrollTrigger: { trigger: nsec, start: 'top top', end: '+=200%', pin: true, scrub: .5, anticipatePin: 1 } });
-      for (var j = 1; j < 4; j++) {
-        nt.to(nframes[j - 1], { opacity: 0, yPercent: -4, duration: .5 }, j)
-          .fromTo(nframes[j], { opacity: 0, yPercent: 4 }, { opacity: 1, yPercent: 0, duration: .5 }, j)
-          .to(nsteps[j - 1], { opacity: .4, duration: .3 }, j)
-          .to(nsteps[j], { opacity: 1, duration: .3 }, j);
-      }
-      nt.to({}, { duration: .8 });
-    }
-
-    g.from(q('[data-wid]'), { y: 60, opacity: 0, rotate: function (i) { return i ? 1.5 : -1.5; }, duration: .9, ease: 'power3.out', stagger: .12,
-      scrollTrigger: { trigger: q('[data-wid]')[0], start: 'top 85%' } });
-
-    if (wide) {
-      var gal = q('[data-gal]')[0], track = q('[data-track]')[0];
-      var dist = function () { return Math.max(0, track.scrollWidth - gal.clientWidth); };
-      g.to(track, { x: function () { return -dist(); }, ease: 'none',
-        scrollTrigger: { trigger: gal, start: 'top top', end: function () { return '+=' + dist(); }, pin: true, scrub: .5, invalidateOnRefresh: true, anticipatePin: 1 } });
-    }
 
     q('[data-no]').forEach(function (l) {
       g.fromTo(l.querySelector('[data-strike]'), { scaleX: 0, rotation: -1.2 }, { scaleX: 1, rotation: -1.2, ease: 'power1.inOut', scrollTrigger: { trigger: l, start: 'top 80%', end: 'top 55%', scrub: true } });
@@ -125,13 +95,6 @@
       say.addEventListener('mouseenter', function () { st.pause(); });
       say.addEventListener('mouseleave', function () { st.play(); });
     }
-
-    var mq = q('[data-mq]')[0], mt = g.to(mq, { xPercent: -50, repeat: -1, duration: 40, ease: 'none' });
-    ST.create({ trigger: mq, start: 'top bottom', end: 'bottom top', onUpdate: function (self) {
-      var v = self.getVelocity();
-      g.to(mt, { timeScale: (v < 0 ? -1 : 1) * (1 + Math.min(Math.abs(v) / 250, 6)), duration: .2, overwrite: true });
-      g.to(mt, { timeScale: v < 0 ? -1 : 1, duration: 1.2, delay: .2, ease: 'power2.out' });
-    } });
 
     g.from(q('[data-fw]'), { yPercent: 110, duration: 1, ease: 'power4.out', stagger: .1, scrollTrigger: { trigger: q('[data-fw]')[0], start: 'top 88%' } });
 

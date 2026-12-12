@@ -1,0 +1,37 @@
+{
+  "name": "tap-boop",
+  "frame_w": 36,
+  "frame_h": 32,
+  "frames": 5,
+  "durations_ms": [
+    80,
+    90,
+    110,
+    130,
+    160
+  ],
+  "loop": false,
+  "head": [
+    [
+      18,
+      13
+    ],
+    [
+      18,
+      10
+    ],
+    [
+      18,
+      11
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      18,
+      12
+    ]
+  ],
+  "sheet": "widget-tap-boop-sheet-1x.png"
+}

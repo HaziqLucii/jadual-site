@@ -20,24 +20,15 @@ a:focus-visible{outline:2px solid var(--rule);outline-offset:3px}
   [data-facts] { margin-left: 28px !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
   #top { padding-top: 96px !important; min-height: auto !important; gap: 40px !important; }
   [data-stamp] { display: none !important; }
-  [data-wk], [data-wall], [data-gal] { height: auto !important; padding-top: 88px !important; padding-bottom: 88px !important; }
+  [data-wall] { height: auto !important; padding-top: 88px !important; padding-bottom: 88px !important; }
   [data-wk] [data-grid] { height: 420px !important; }
   [data-dn] { display: none; }
   [data-wfit] { --ws: 1 !important; margin: 0 !important; }
   section, footer { padding-top: 88px !important; padding-bottom: 88px !important; }
-  [data-gal] > div:first-child { padding-left: 28px !important; padding-right: 16px !important; }
-  [data-gal] [data-turn] { display: none; }
-  [data-track] { width: auto !important; overflow-x: auto; scroll-snap-type: x mandatory; padding-left: 28px !important; padding-right: 16px !important; padding-bottom: 12px !important; gap: 24px !important; }
-  [data-track] > div { scroll-snap-align: start; }
-  [data-wid] { width: 100% !important; padding: 20px !important; }
-  [data-wid] img { max-width: 100%; height: auto !important; }
   footer > div:last-child { margin-top: 80px !important; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  /* No pinned sideways scroll: the one-sheet gallery scrolls by hand. */
-  [data-gal] { height: auto !important; padding: 88px 0 !important; }
-  [data-track] { width: auto !important; overflow-x: auto; padding-bottom: 12px !important; }
 }
 
 /* Privacy and terms */
@@ -64,19 +55,6 @@ a:focus-visible{outline:2px solid var(--rule);outline-offset:3px}
 .doc img.pic{display:block;width:103.45%;max-width:none;height:auto;margin-left:-3.45%}
 .doc .pics-links{margin:0 0 4px}
 
-/* Notes scene: steps on the left, the four figures on the right. Static by default (phones, reduced motion,
-   short screens); landing.js sets data-live on wide screens and pins it. */
-.n-steps { list-style: none; margin: 36px 0 0; padding: 0; max-width: 520px; }
-.n-step { display: flex; gap: 16px; padding: 0 0 22px; }
-.n-dot { flex: none; width: 34px; height: 34px; border-radius: 50%; background: #FFE45C; border: 2px solid rgb(var(--k)); display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 15px; }
-.n-t { font-family: 'Instrument Serif', serif; font-size: 30px; line-height: 1.05; }
-.n-d { margin-top: 4px; font-size: 14.5px; line-height: 1.5; color: rgba(var(--k), .85); }
-.n-stage { display: flex; flex-direction: column; align-items: center; gap: 44px; }
-.n-frame { margin: 0; }
-[data-live] .n-stage { display: block; position: relative; width: 340px; height: 644px; margin: calc((var(--ws, 1) - 1) * 322px) auto; transform: scale(var(--ws, 1)); transform-origin: 50% 50%; }
-[data-live] .n-frame { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
-[data-live] .n-frame:not(:first-child) { opacity: 0; }
-[data-live] .n-step:not(:first-child) { opacity: .4; }
 
 .play-btn{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:13px;min-height:58px;box-sizing:border-box;padding:11px 25px 11px 20px;border:1.5px solid rgb(var(--k));border-radius:2px;background:rgb(var(--k));color:rgb(var(--g));text-decoration:none}
 .play-btn__logo{display:block;flex:none;width:30px;height:30px}

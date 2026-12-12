@@ -1,0 +1,42 @@
+{
+  "name": "tap-question",
+  "frame_w": 36,
+  "frame_h": 32,
+  "frames": 6,
+  "durations_ms": [
+    100,
+    90,
+    170,
+    170,
+    170,
+    160
+  ],
+  "loop": false,
+  "head": [
+    [
+      18,
+      12
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      18,
+      12
+    ]
+  ],
+  "sheet": "widget-tap-question-sheet-1x.png"
+}
