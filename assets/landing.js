@@ -47,10 +47,8 @@
     g.fromTo(q('[data-mark]'), { backgroundSize: '0% 55%' }, { backgroundSize: '100% 55%', duration: .9, ease: 'power2.inOut', delay: .7 });
     g.from(q('[data-hf]'), { y: 18, opacity: 0, duration: .8, ease: 'power3.out', stagger: .09, delay: .45 });
     g.from(q('[data-hphone]'), { y: 90, opacity: 0, duration: 1.2, ease: 'power3.out', delay: .3 });
-    g.from(q('[data-stamp]'), { scale: 2.2, opacity: 0, rotate: -40, duration: .35, ease: 'power4.in', delay: 1.3 });
     var hero = q('[data-hero]')[0];
     g.to(q('[data-hpar]'), { y: -140, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
-    g.to(q('[data-stamp]'), { y: -220, rotate: -4, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
     g.from(q('[data-fact]'), { y: 20, opacity: 0, duration: .7, ease: 'power3.out', stagger: .08, scrollTrigger: { trigger: q('[data-fact]')[0], start: 'top 92%' } });
     q('[data-r]').forEach(function (el) {
       g.from(el, { y: 26, opacity: 0, duration: .8, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%' } });

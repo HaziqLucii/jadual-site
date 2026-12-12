@@ -52,23 +52,23 @@ LOGO = ('<span aria-hidden="true" style="position:relative;display:inline-block;
 C = {
  'en': dict(
   htmlLang='en', crossed='Crossed out, on purpose.', todayAlt='Today', title='Jadual: your weekly timetable, on your home and lock screen',
-  desc='Jadual is a weekly timetable app for Android, made for classes and work. Type your timetable once and see it as widgets and as a lock screen wallpaper. Offline, no account, no ads. English, Malay, Indonesian.',
+  desc='Jadual is a weekly timetable app for Android, made for work and classes. Type your timetable once and see it as widgets and as a lock screen wallpaper. Offline, no account, no ads. English, Malay, Indonesian.',
   navWall='Wallpaper', navWid='Widgets', getApp='Get the app',
   navPlay='Playbook', playLine='The free illustrated guide (PDF)', newTag='NEW', followLbl='Follow', 
-  kicker='Android timetable · Offline · EN / BM / ID', tagline='Type your timetable once. See it everywhere.',
-  heroP='On your home screen as a widget, and on your lock screen as a wallpaper drawn around your clock. For a semester or a weekly routine. No account, no cloud, no ads.',
-  getOn='GET IT ON', watch='Watch a week fill in ↓', followOn='FOLLOW ON', watchOn='WATCH ON', fig='Fig.', fig1='Friday, 11:18', week7='WEEK 7',
+  kicker='Android weekly timetable · Offline · EN / BM / ID', tagline='Type your timetable once. See it everywhere.',
+  heroP='On your home screen as a widget, and on your lock screen as a wallpaper drawn around your clock. For your work week, your classes, the gym, whatever your week is made of. No account, no cloud, no ads.',
+  getOn='GET IT ON', watch='Watch a week fill in ↓', followOn='FOLLOW ON', watchOn='WATCH ON', fig='Fig.', swRoutine='Weekly routine', swUni='University or school', 
   q1='Question 1.', q2='Question 2.', q3='Question 3.', 
   of16='of 16 slots · 7 subjects', weekTitle='Week 7',
   r1k='Or a weekly routine.',
-  r1p='For a gym, tuition or ngaji week. The same idea, with activities instead of subjects: no codes, no semester, no A/B weeks. Add one-off events too, and with Pro, show your phone calendar.',
+  r1p='Work hours, gym days, a side project: anything that repeats each week. Add it once, with no semesters or subject codes to set up. One-off events fit in too, and with Pro your phone calendar shows up alongside.',
   days7=['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
   overlap='Tue: CS201 and CS230 overlap by 50 min.', moved='Class updated. Tap to undo.',
   h2='Where do I need to be next?',
   p2='Today answers it in two seconds: the class you are in and how long it has left, the next one and when it starts, and the free periods in between, including the long Friday break.',
-  h3='Your lock screen, as a timetable.',
-  p3='Choose Today or Tomorrow, where the list sits, its size and details, and the paper behind it. Jadual draws around your clock and icons, so nothing important hides under them. With Pro it redraws at 06:00 and whenever your timetable changes.',
-  wallT=[('Today · Graph', 'Lock screen'), ('Tomorrow · Jubin', 'Lock screen · Pro paper'), ('Today · your photo', 'Exam countdown · Pro')],
+  h3='Why open an app to see your day?',
+  p3='The lock screen is the one you look at most, so Jadual draws your day on it: around the clock and icons, never under them. Pick Today for the morning or Tomorrow for the night before, then a paper, or your own photo. With Pro it redraws at 06:00 and whenever your timetable changes.',
+  wallT=[('Check the time. See your day.', 'Today · Graph'), ('Pack tonight for tomorrow.', 'Tomorrow · Jubin · Pro paper'), ('Your own photo behind it.', 'Today · your photo · Exam countdown · Pro')],
   h4='Twelve widgets, in your theme.',
   p4='Today at 4×2 is free. Pro adds eleven more: Next class, Week, Next exam, Exam strip, Exams, Due, To-do, Latest notes, Revise, Pinned note and Quick note. All of them follow the theme you pick.',
   widK='The Today widget on three papers',
@@ -94,23 +94,23 @@ C = {
   shot='Screenshot from the app'),
  'ms': dict(
   htmlLang='ms', crossed='Dipangkah, dengan sengaja.', todayAlt='Hari ini', title='Jadual: jadual mingguan anda, di skrin utama dan skrin kunci',
-  desc='Jadual ialah aplikasi jadual mingguan Android untuk kelas dan kerja. Taip jadual anda sekali dan lihat sebagai widget dan sebagai latar skrin kunci. Luar talian, tiada akaun, tiada iklan.',
+  desc='Jadual ialah aplikasi jadual mingguan Android untuk kerja dan kelas. Taip jadual anda sekali dan lihat sebagai widget dan sebagai latar skrin kunci. Luar talian, tiada akaun, tiada iklan.',
   navWall='Latar skrin', navWid='Widget', getApp='Dapatkan apl',
   navPlay='Playbook', playLine='Panduan bergambar percuma (PDF)', newTag='BARU', followLbl='Ikuti', 
-  kicker='Jadual Android · Luar talian · EN / BM / ID', tagline='Taip jadual anda sekali. Lihat di mana-mana.',
-  heroP='Di skrin utama sebagai widget, dan di skrin kunci sebagai latar skrin yang dilukis di sekitar jam anda. Untuk satu semester atau rutin mingguan. Tiada akaun, tiada awan, tiada iklan.',
-  getOn='DAPATKANNYA DI', watch='Lihat jadual seminggu terisi ↓', followOn='IKUTI DI', watchOn='TONTON DI', fig='Rajah', fig1='Jumaat, 11:18', week7='MINGGU 7',
+  kicker='Jadual mingguan Android · Luar talian · EN / BM / ID', tagline='Taip jadual anda sekali. Lihat di mana-mana.',
+  heroP='Di skrin utama sebagai widget, dan di skrin kunci sebagai latar skrin yang dilukis di sekitar jam anda. Untuk minggu kerja anda, kelas anda, gim, apa sahaja yang mengisi minggu anda. Tiada akaun, tiada awan, tiada iklan.',
+  getOn='DAPATKANNYA DI', watch='Lihat jadual seminggu terisi ↓', followOn='IKUTI DI', watchOn='TONTON DI', fig='Rajah', swRoutine='Rutin mingguan', swUni='Universiti atau sekolah', 
   q1='Soalan 1.', q2='Soalan 2.', q3='Soalan 3.', 
   of16='daripada 16 slot · 7 subjek', weekTitle='Minggu 7',
   r1k='Atau rutin mingguan.',
-  r1p='Untuk gim, tuisyen atau kelas mengaji. Idea yang sama, dengan aktiviti dan bukan subjek: tiada kod, tiada semester, tiada minggu A/B. Tambah juga acara sekali sahaja, dan dengan Pro, paparkan kalendar telefon anda.',
+  r1p='Waktu kerja, hari ke gim, projek sampingan: apa sahaja yang berulang setiap minggu. Tambah sekali, tanpa perlu sediakan semester atau kod subjek. Acara sekali sahaja pun boleh ditambah, dan dengan Pro, kalendar telefon anda turut dipaparkan di sini.',
   days7=['Isn', 'Sel', 'Rab', 'Kha', 'Jum', 'Sab', 'Ahd'],
   overlap='Sel: CS201 dan CS230 bertindih 50 min.', moved='Kelas dikemas kini. Ketik untuk batal.',
   h2='Ke mana saya perlu pergi seterusnya?',
   p2='Hari ini menjawabnya dalam dua saat: kelas yang sedang anda hadiri dan berapa lama lagi, kelas seterusnya dan bila ia bermula, serta waktu kosong di antaranya, termasuk rehat panjang hari Jumaat.',
-  h3='Skrin kunci anda, sebagai jadual.',
-  p3='Pilih Hari ini atau Esok, kedudukan senarai, saiz dan butirannya, serta kertas di belakangnya. Jadual melukis di sekitar jam dan ikon anda, supaya tiada yang penting tersembunyi. Dengan Pro, ia dilukis semula pada 06:00 dan setiap kali jadual waktu anda berubah.',
-  wallT=[('Hari ini · Graph', 'Skrin kunci'), ('Esok · Jubin', 'Skrin kunci · kertas Pro'), ('Hari ini · foto anda', 'Kiraan peperiksaan · Pro')],
+  h3='Kenapa perlu buka aplikasi untuk lihat hari anda?',
+  p3='Skrin kunci ialah skrin yang paling kerap anda pandang, jadi Jadual melukis hari anda di situ: di sekitar jam dan ikon, tidak di bawahnya. Pilih Hari ini untuk waktu pagi atau Esok untuk malam sebelumnya, kemudian kertas, atau foto anda sendiri. Dengan Pro, ia dilukis semula pada 06:00 dan setiap kali jadual waktu anda berubah.',
+  wallT=[('Semak jam. Nampak hari anda.', 'Hari ini · Graph'), ('Sediakan beg malam ini untuk esok.', 'Esok · Jubin · kertas Pro'), ('Foto anda sendiri di belakangnya.', 'Hari ini · foto anda · Kiraan peperiksaan · Pro')],
   h4='Dua belas widget, dalam tema anda.',
   p4='Hari ini pada 4×2 percuma. Pro menambah sebelas lagi: Kelas seterusnya, Minggu, Peperiksaan seterusnya, Jalur peperiksaan, Peperiksaan (senarai), Tarikh akhir, Senarai tugas, Nota terkini, Ulang kaji, Nota disemat dan Nota pantas. Semuanya mengikut tema pilihan anda.',
   widK='Widget Hari ini pada tiga kertas',
@@ -135,23 +135,23 @@ C = {
   shot='Tangkapan skrin daripada aplikasi'),
  'id': dict(
   htmlLang='id', crossed='Dicoret, dengan sengaja.', todayAlt='Hari ini', title='Jadual: jadwal mingguanmu, di layar utama dan layar kunci',
-  desc='Jadual adalah aplikasi jadwal mingguan Android untuk kuliah dan kerja. Ketik jadwalmu sekali dan lihat sebagai widget dan wallpaper layar kunci. Luring, tanpa akun, tanpa iklan.',
+  desc='Jadual adalah aplikasi jadwal mingguan Android untuk kerja dan kuliah. Ketik jadwalmu sekali dan lihat sebagai widget dan wallpaper layar kunci. Luring, tanpa akun, tanpa iklan.',
   navWall='Wallpaper', navWid='Widget', getApp='Unduh',
   navPlay='Playbook', playLine='Panduan bergambar gratis (PDF)', newTag='BARU', followLbl='Ikuti', 
-  kicker='Jadwal Android · Luring · EN / BM / ID', tagline='Ketik jadwalmu sekali. Lihat di mana saja.',
-  heroP='Di layar utama sebagai widget, dan di layar kunci sebagai wallpaper yang digambar di sekitar jammu. Untuk satu semester atau rutinitas mingguan. Tanpa akun, tanpa cloud, tanpa iklan.',
-  getOn='TERSEDIA DI', watch='Lihat jadwal seminggu terisi ↓', followOn='IKUTI DI', watchOn='TONTON DI', fig='Gambar', fig1='Jumat, 11.18', week7='MINGGU 7',
+  kicker='Jadwal mingguan Android · Luring · EN / BM / ID', tagline='Ketik jadwalmu sekali. Lihat di mana saja.',
+  heroP='Di layar utama sebagai widget, dan di layar kunci sebagai wallpaper yang digambar di sekitar jammu. Untuk minggu kerjamu, jadwal kelasmu, gym, apa pun isi mingguanmu. Tanpa akun, tanpa cloud, tanpa iklan.',
+  getOn='TERSEDIA DI', watch='Lihat jadwal seminggu terisi ↓', followOn='IKUTI DI', watchOn='TONTON DI', fig='Gambar', swRoutine='Rutinitas mingguan', swUni='Kampus atau sekolah', 
   q1='Soal 1.', q2='Soal 2.', q3='Soal 3.', 
   of16='dari 16 slot · 7 mata kuliah', weekTitle='Minggu 7',
   r1k='Atau rutinitas mingguan.',
-  r1p='Untuk jadwal gym, les atau mengaji. Idenya sama, dengan kegiatan sebagai ganti mata kuliah: tanpa kode, tanpa semester, tanpa minggu A/B. Acara sekali jalan juga bisa ditambahkan, dan dengan Pro, acara dari kalender ponselmu ikut tampil.',
+  r1p='Jam kerja, hari gym, proyek sampingan: apa pun yang berulang tiap minggu. Tambahkan sekali saja, tanpa perlu mengatur semester atau kode mata kuliah. Acara sekali jalan juga bisa masuk, dan dengan Pro, kalender ponselmu ikut tampil di sini.',
   days7=['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'],
   overlap='Sel: CS201 dan CS230 bentrok 50 mnt.', moved='Jadwal diperbarui. Ketuk untuk membatalkan.',
   h2='Ke mana aku harus pergi berikutnya?',
   p2='Hari ini menjawabnya dalam dua detik: kuliah yang sedang berlangsung dan sisa waktunya, kuliah berikutnya dan kapan dimulai, serta jam kosong di antaranya, termasuk jeda panjang hari Jumat.',
-  h3='Layar kuncimu, sebagai jadwal.',
-  p3='Pilih Hari ini atau Besok, letak daftar, ukuran dan detailnya, serta kertas di belakangnya. Jadual menggambar di sekitar jam dan ikonmu, jadi tidak ada yang penting tertutup. Dengan Pro, digambar ulang pukul 06.00 dan setiap kali jadwalmu berubah.',
-  wallT=[('Hari ini · Graph', 'Layar kunci'), ('Besok · Jubin', 'Layar kunci · kertas Pro'), ('Hari ini · fotomu', 'Hitung mundur ujian · Pro')],
+  h3='Kenapa harus buka aplikasi untuk melihat harimu?',
+  p3='Layar kunci adalah layar yang paling sering kamu lihat, jadi Jadual menggambar harimu di sana: di sekitar jam dan ikon, tidak di bawahnya. Pilih Hari ini untuk pagi atau Besok untuk malam sebelumnya, lalu kertas, atau fotomu sendiri. Dengan Pro, digambar ulang pukul 06.00 dan setiap kali jadwalmu berubah.',
+  wallT=[('Cek jam. Lihat harimu.', 'Hari ini · Graph'), ('Siapkan tas malam ini untuk besok.', 'Besok · Jubin · kertas Pro'), ('Fotomu sendiri di belakangnya.', 'Hari ini · fotomu · Hitung mundur ujian · Pro')],
   h4='Dua belas widget, sesuai temamu.',
   p4='Hari ini ukuran 4×2 gratis. Pro menambahkan sebelas lagi: Kuliah berikutnya, Minggu (seminggu penuh), Ujian berikutnya, Ujian sebaris, Daftar ujian, Tenggat, To-do, Catatan terbaru, Bahan ujian, Catatan disematkan, dan Catatan cepat. Semuanya mengikuti tema pilihanmu.',
   widK='Widget Hari ini di tiga kertas',
@@ -351,9 +351,17 @@ def page(lang):
                     f'{e(c["wallT"][i][1])}</span></span></div>'
                     for i, (n, _) in enumerate(WALLS))
     wphones = ''.join(f'<div data-wph="" style="position:absolute;inset:0;overflow:hidden;border-radius:26px;outline:1.5px solid rgb(var(--k));'
-                      f'outline-offset:0;opacity:{1 if i == 0 else 0}"><img src="{shots}{f}.jpg" alt="{e(c["wallT"][i][0])}" width="290" height="644" '
+                      f'outline-offset:0;opacity:{1 if i == 0 else 0}"><img src="{shots}{f}.jpg" alt="{e(c["wallT"][i][1])}" width="290" height="644" '
                       'loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div>'
                       for i, (_, f) in enumerate(WALLS))
+    hero_shots = ''.join(
+        f'<img data-hscr="" src="{shots}{f}.jpg" alt="{e(c[k])}" width="290" height="644" decoding="async" {"fetchpriority=\"high\"" if i == 0 else "loading=\"lazy\""} '
+        f'style="position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;opacity:{1 if i == 0 else 0};transition:opacity .6s">'
+        for i, (f, k) in enumerate((('routine', 'swRoutine'), ('today', 'swUni'))))
+    hero_btns = ''.join(
+        f'<button type="button" data-hbtn="" aria-pressed="{"true" if i == 0 else "false"}" style="font:700 10.5px \'IBM Plex Sans\',sans-serif;letter-spacing:.06em;'
+        f'text-transform:uppercase;color:inherit;padding:5px 8px;border:1.5px solid rgb(var(--k));border-radius:2px;cursor:pointer;background:{"#FFE45C" if i == 0 else "transparent"};'
+        f'white-space:nowrap">{e(c[k])}</button>' for i, k in enumerate(('swRoutine', 'swUni')))
     lab = 'font-size:13px;font-weight:600;color:rgba(var(--k),.75)'
     twid = ''.join(f'<div data-r="" style="display:flex;flex-direction:column;gap:8px;max-width:100%"><img src="{shots}wid_{f}_today.jpg" alt="{e(c["shot"])}" '
                    f'width="320" height="199" loading="lazy" style="display:block;width:320px;max-width:100%;height:auto;border-radius:18px;outline:1.5px solid rgb(var(--k))">'
@@ -474,11 +482,12 @@ def page(lang):
 {e(c['followLbl'])} <a href="{TIKTOK}" target="_blank" rel="noopener" style="text-decoration:underline">TikTok</a><span aria-hidden="true">·</span><a href="{YOUTUBE}" target="_blank" rel="noopener" style="text-decoration:underline">YouTube</a>
 </div>
 </div>
-<div data-hpar="" style="position:relative;z-index:1;justify-self:center"><div data-hphone="" style="display:flex;flex-direction:column;gap:12px">
-{phone(shots + 'today.jpg', c['todayAlt'], 290, 644, 26, '1.5deg', offset=0)}
-<div style="display:flex;justify-content:space-between;{serif};font-style:italic;font-size:17px;color:rgba(var(--k),.75);margin-top:10px"><span>{e(c['fig'])} 1</span><span>{e(c['fig1'])}</span></div>
+<div data-hpar="" style="position:relative;z-index:1;justify-self:center"><div data-hphone="" data-hs="" style="display:flex;flex-direction:column;gap:12px">
+<div style="position:relative;width:290px;height:644px;overflow:hidden;border-radius:26px;outline:1.5px solid rgb(var(--k));outline-offset:0;transform:rotate(1.5deg)">
+{hero_shots}
+</div>
+<div style="display:flex;justify-content:center;gap:6px;margin-top:10px">{hero_btns}</div>
 </div></div>
-<span data-stamp="" style="position:absolute;right:clamp(20px,6vw,90px);top:110px;width:120px;height:120px;border:2px solid var(--rule);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--rule);transform:rotate(-12deg);{serif};z-index:3"><span style="font-style:italic;font-size:56px;line-height:.9">A+</span><span style="font-size:11px;font-family:'IBM Plex Sans',sans-serif;font-weight:600;letter-spacing:.1em">{e(c['week7'])}</span></span>
 </header>
 
 <div data-facts="" style="border-top:1.5px solid rgb(var(--k));border-bottom:1.5px solid rgb(var(--k));margin-left:clamp(48px,7vw,104px);display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));background:rgba(var(--g),.7)">
@@ -579,6 +588,7 @@ def page(lang):
 <script src="{up}assets/landing.js"></script>
 <script src="{up}assets/timo.js"></script>
 <script src="{up}assets/papers.js"></script>
+<script src="{up}assets/hero.js"></script>
 </body>
 </html>
 '''
